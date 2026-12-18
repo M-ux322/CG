@@ -1,0 +1,12 @@
+.idea/
+.vscode/
+cmake-build-*/
+build/
+build-*/
+out/
+_deps/
+CMakeFiles/
+CMakeCache.txt
+*.exe
+*.obj
+*.pdb
